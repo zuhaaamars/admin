@@ -1,0 +1,244 @@
+/* ====== Pencarian ====== */
+.search-container {
+  display: flex;
+  justify-content: flex-end; /* pojok kanan */
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.search-input {
+  padding: 10px 14px;
+  border: 1.5px solid #b5d4e8;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 260px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #5da0c7;
+  box-shadow: 0 0 5px rgba(93, 160, 199, 0.4);
+}
+
+.search-button {
+  background-color: #5da0c7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-button:hover {
+  background-color: #3f8cb8;
+  transform: translateY(-1px);
+}
+
+/* ====== Tab Navigasi ====== */
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  gap: 20px;
+}
+
+.tabs span,
+.tabs a {
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  display: inline-block;
+}
+
+/* Tab aktif (Pasien) */
+.active-tab {
+  background-color: #5da0c7;
+  color: #ffffff !important; /* pastikan teks putih */
+  box-shadow: 0 3px 6px rgba(93, 160, 199, 0.3);
+}
+
+/* Tab tidak aktif (Tenaga Medis) */
+.inactive-tab {
+  background-color: #f1f1f1;
+  color: #555 !important;
+}
+
+.inactive-tab:hover {
+  background-color: #e3e3e3;
+  color: #333 !important;
+}
+
+
+/* ====== Tabel ====== */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+th {
+  background-color: #5da0c7;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* ====== Status Terapi ====== */
+.status {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.status.selesai {
+  background-color: #c3f1c3;
+  color: #247a24;
+}
+
+.status.proses {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status.belum {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* ====== Tombol Aksi ====== */
+.btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin: 0 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn.lihat {
+  background-color: #5da0c7;
+  color: white;
+}
+
+.btn.lihat:hover {
+  background-color: #3f8cb8;
+}
+
+.btn.hapus {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.btn.hapus:hover {
+  background-color: #c0392b;
+}
+
+/* ====== Next Button ====== */
+.next-button-container {
+  position: fixed;
+  bottom: 30px;
+  right: 40px;
+  z-index: 100;
+}
+
+.btn-next {
+  background-color: #5da0c7;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-next:hover {
+  background-color: #3f8cb8;
+}
+
+/* ===== MODAL DETAIL ===== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px 30px;
+  width: 400px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content h2 {
+  text-align: center;
+  color: #317da7;
+  margin-bottom: 15px;
+}
+
+.modal-content p {
+  font-size: 15px;
+  color: #333;
+  margin: 6px 0;
+}
+
+.modal-buttons {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.btn.batal {
+  background-color: #ccc;
+  color: #333;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn.batal:hover {
+  background-color: #b1b1b1;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

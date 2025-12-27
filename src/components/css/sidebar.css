@@ -1,0 +1,67 @@
+.sidebar {
+  background-color: #6ec1e2b7; /* tetap */
+  width: 220px;
+  padding: 20px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* lebih aman dari 140vh */
+  box-sizing: border-box;
+}
+
+/* ================= LOGO ================= */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.logo img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.logo h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.logo span {
+  color: #007ACC; /* tetap */
+}
+
+/* ================= MENU ================= */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin-bottom: 10px;
+}
+
+.menu-link {
+  display: block;
+  padding: 10px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #fff; /* tetap */
+  font-size: 14px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover */
+.menu-link:hover {
+  background-color: #ffffff60; /* tetap */
+}
+
+/* Active */
+.menu-link.active {
+  background-color: #fff; /* tetap */
+  color: #000;
+  font-weight: 600;
+}

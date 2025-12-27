@@ -1,0 +1,61 @@
+.screening-container {
+  padding: 30px;
+}
+
+.page-title {
+  margin-bottom: 20px;
+}
+
+.search-container input {
+  padding: 8px;
+  width: 250px;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+table th {
+  background: #4da3ff;
+  color: white;
+}
+
+.btn {
+  padding: 6px 10px;
+  margin-right: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.lihat { background: #4caf50; color: white; }
+.btn.hapus { background: #f44336; color: white; }
+.btn-next { margin-top: 15px; padding: 8px 15px; }
+
+.empty { text-align: center; color: #777; }
+
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 400px;
+  border-radius: 8px;
+}
+
+.btn.batal {
+  margin-top: 10px;
+}

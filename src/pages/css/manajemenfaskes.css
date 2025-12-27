@@ -1,0 +1,193 @@
+/* ===== Overlay Modal ===== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* ===== Konten Modal ===== */
+.modal-content {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px 30px;
+  width: 450px;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modal-content h2 {
+  text-align: center;
+  color: #317da7;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.modal-content p {
+  font-size: 15px;
+  color: #333;
+  margin: 4px 0;
+  line-height: 1.4;
+}
+
+/* ===== Tombol di Dalam Modal ===== */
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end; /* tombol ke kanan bawah */
+  margin-top: 25px;
+}
+
+/* ===== Tombol Umum ===== */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* ===== Warna Tombol Sama Seperti Tombol Lain ===== */
+.btn.batal {
+  background-color: #5da0c7; /* warna biru senada */
+  color: #fff;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+}
+
+.btn.batal:hover {
+  background-color: #3f8cb8;
+  transform: translateY(-1px);
+}
+
+/* ===== Animasi Muncul ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   BUTTON TAMBAH FASKES
+========================= */
+.btn.tambah {
+  background-color: #2ecc71;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn.tambah:hover {
+  background-color: #27ae60;
+}
+
+/* =========================
+   MODAL (REUSE)
+========================= */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.modal-content h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* =========================
+   FORM TAMBAH
+========================= */
+.modal-content form input[type="text"],
+.modal-content form input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.modal-content form input:focus {
+  outline: none;
+  border-color: #2ecc71;
+}
+
+/* =========================
+   BUTTON SIMPAN & BATAL
+========================= */
+.btn.simpan {
+  background-color: #3498db;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.btn.simpan:hover {
+  background-color: #2980b9;
+}
+
+.btn.batal {
+  background-color: #e74c3c;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.batal:hover {
+  background-color: #c0392b;
+}
+
+/* =========================
+   ANIMASI
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
